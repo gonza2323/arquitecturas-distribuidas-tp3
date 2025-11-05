@@ -1,0 +1,1 @@
+mpirun --hostfile ../ips.txt --mca btl_tcp_if_include 192.168.1.0/24 --mca plm_rsh_args "-i /home/gonza/.ssh/desktop" main.out
